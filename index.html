@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KONI Papua Tengah</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="topbar">
+        <marquee behavior="scroll" direction="left" scrollamount="3">
+            KONI Provinsi Papua Tengah - Komite Olahraga Nasional Indonesia
+        </marquee>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <img src="assets/images/logo-koni.png" alt="Logo KONI" class="logo" />
+            <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#berita">Berita</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="beranda">
+        <div class="hero-overlay">
+            <h1>Selamat Datang di Website Resmi</h1>
+            <h2>KONI Papua Tengah</h2>
+            <p>Bersama kita majukan olahraga di Bumi Cendrawasih!</p>
+        </div>
+    </section>
+
+    <section id="form-beranda" class="form-section">
+        <div class="container">
+            <h2>Formulir Beranda</h2>
+            <form>
+                <input type="text" placeholder="Judul Beranda" required />
+                <textarea rows="4" placeholder="Isi Beranda" required></textarea>
+                <button type="submit">Simpan</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="profil" class="profil">
+        <div class="container">
+            <h2>Profil</h2>
+            <p>KONI Papua Tengah merupakan wadah pembinaan dan pengembangan olahraga prestasi di Provinsi Papua Tengah.
+            </p>
+        </div>
+    </section>
+
+    <section id="form-profil" class="form-section">
+        <div class="container">
+            <h2>Formulir Profil</h2>
+            <form>
+                <input type="text" placeholder="Judul Profil" required />
+                <textarea rows="4" placeholder="Isi Profil" required></textarea>
+                <button type="submit">Simpan</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="berita" class="berita">
+        <div class="container">
+            <h2>Berita</h2>
+            <div class="berita-list">
+                <div class="berita-item">
+                    <img src="assets/images/berita1.jpg" alt="Berita 1" />
+                    <h3>Judul Berita 1</h3>
+                    <p>Deskripsi singkat berita pertama yang menarik dan informatif.</p>
+                    <a href="#">Selengkapnya</a>
+                </div>
+                <div class="berita-item">
+                    <img src="assets/images/berita2.jpg" alt="Berita 2" />
+                    <h3>Judul Berita 2</h3>
+                    <p>Deskripsi singkat berita kedua yang menarik dan informatif.</p>
+                    <a href="#">Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="form-berita" class="form-section">
+        <div class="container">
+            <h2>Formulir Berita</h2>
+            <form>
+                <input type="text" placeholder="Judul Berita" required />
+                <textarea rows="4" placeholder="Isi Berita" required></textarea>
+                <button type="submit">Simpan</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="galeri" class="galeri">
+        <div class="container">
+            <h2>Galeri</h2>
+            <div class="galeri-grid">
+                <img src="assets/images/berita1.jpg" alt="Galeri 1">
+                <img src="assets/images/berita2.jpg" alt="Galeri 2">
+            </div>
+        </div>
+    </section>
+
+    <section id="form-galeri" class="form-section">
+        <div class="container">
+            <h2>Formulir Galeri</h2>
+            <form>
+                <input type="text" placeholder="Judul Galeri" required />
+                <input type="file" required />
+                <button type="submit">Unggah</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak">
+        <div class="container">
+            <h2>Kontak</h2>
+            <form>
+                <input type="text" placeholder="Nama Anda" required />
+                <input type="email" placeholder="Email Anda" required />
+                <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 KONI Papua Tengah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        toggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

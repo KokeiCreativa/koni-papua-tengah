@@ -1,0 +1,223 @@
+/* Umum */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+.topbar {
+    background: #c80000;
+    color: #fff;
+    padding: 6px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Navigasi */
+.navbar {
+    background-color: #fff;
+    border-bottom: 2px solid #c80000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #c80000;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    font-size: 28px;
+    border: none;
+    color: #c80000;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: url('assets/images/hero-banner.jpg') no-repeat center center/cover;
+    height: 60vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* latar hitam transparan */
+    padding: 50px 20px;
+    text-align: center;
+}
+
+
+.hero h1,
+.hero h2,
+.hero p {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Konten Umum */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Berita */
+.berita-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.berita-item {
+    flex: 1;
+    min-width: 280px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.berita-item img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* Galeri */
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.galeri-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Formulir */
+form input,
+form textarea,
+form button {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    background-color: #c80000;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #c80000;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 30px;
+}
+
+/* Responsif Mobile */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        width: 100%;
+        margin-top: 10px;
+        border-top: 1px solid #ccc;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 10px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 28px;
+    }
+
+    .hero-overlay h2 {
+        font-size: 22px;
+    }
+
+    .hero-overlay p {
+        font-size: 16px;
+    }
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #c80000;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+}
+
+.nav-links li a:hover {
+    background-color: #a50000;
+}
